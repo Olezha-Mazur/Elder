@@ -1,0 +1,23 @@
+spell sum_of_squares(n int) int {
+    smn total int = 0
+    for (i int: 1 => n) {
+        total = total + i * i
+    }
+    cast total
+}
+
+spell main() int {
+    smn result int
+    result = sum_of_squares(5) // 1*1 + 2*2 + 3*3 + 4*4 + 5*5 = 1+4+9+16+25 = 55
+    
+    smn data int[3] = {10, 20, 30}
+    data[1] = result
+    
+    if (data[1] > 50) {
+        print(data[1])
+    } else {
+        print(0)
+    }
+    
+    cast data[1]
+}

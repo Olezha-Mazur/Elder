@@ -1,0 +1,31 @@
+spell make_garbage(count int) int {
+    smn i int = 0
+    while (i < count) {
+        smn tmp int[100000] = {i, 0, 0}
+        i = i + 1
+    }
+    cast 0
+}
+
+spell allocate_and_keep() int {
+    smn arr int[100000] = {0, 0, 0}
+    arr[0] = 123456
+    arr[99999] = 654321
+    
+    print(arr[0])
+    print(arr[99999])
+    
+    cast arr[0]
+}
+
+spell main() int {
+    print(111)
+    smn d1 int = make_garbage(10)
+    print(222)
+    smn kept int = allocate_and_keep()
+    print(333)
+    smn d2 int = make_garbage(10)
+    print(444)
+    cast kept
+}
+

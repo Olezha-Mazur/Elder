@@ -1,0 +1,20 @@
+spell test_folding() int {
+    smn a int
+    smn b int
+    smn c int
+    
+    a = 2 + 3 * 4
+    b = 10 - 2
+    c = 100 / 5
+    
+    print(a)
+    print(b)
+    print(c)
+    
+    cast 0
+}
+
+spell main() int {
+    test_folding()
+    cast 0
+}

@@ -1,0 +1,26 @@
+spell test_dce() int {
+    smn x int
+    x = 10
+    
+    if (1) {
+        print(x)
+    } else {
+        print(999)
+    }
+    
+    if (0) {
+        print(888)
+    } else {
+        print(x)
+    }
+    
+    cast x
+    
+    print(777)
+    print(666)
+}
+
+spell main() int {
+    test_dce()
+    cast 0
+}

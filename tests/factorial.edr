@@ -1,0 +1,13 @@
+spell factorial(n int) int {
+    if (n <= 1) {
+        cast 1
+    }
+    cast n * factorial(n - 1)
+}
+
+spell main() int {
+    smn result int
+    result = factorial(10)
+    print(result)
+    cast result
+}

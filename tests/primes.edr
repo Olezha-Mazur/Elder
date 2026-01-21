@@ -1,0 +1,36 @@
+spell markMultiples(prime int[], num int, limit int) int {
+    smn j int = num * 2
+    while (j <= limit) {
+        prime[j] = 0
+        j = j + num
+    }
+    cast 0
+}
+
+spell sieve(n int) int {
+    smn count int = 0
+    smn prime int[100001] = {0, 0, 0}
+    
+    for (i int: 0 => n) {
+        prime[i] = 1
+    }
+    
+    prime[0] = 0
+    prime[1] = 0
+    
+    for (i int: 2 => n) {
+        if (prime[i] == 1) {
+            count = count + 1
+            smn dummy int = markMultiples(prime, i, n)
+        }
+    }
+    
+    cast count
+}
+
+spell main() int {
+    smn result int
+    result = sieve(100000)
+    print(result)
+    cast result
+}

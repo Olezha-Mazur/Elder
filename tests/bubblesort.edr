@@ -1,0 +1,36 @@
+spell printArray(arr int[], size int) int {
+    for (i int: 0 => size - 1) {
+        print(arr[i])
+    }
+    cast 0
+}
+
+spell bubblesort(arr int[], size int) int {
+    for (i int: 0 => size - 1) {
+        for (j int: 0 => size - i - 2) {
+            if (arr[j] > arr[j + 1]) {
+                smn temp int = arr[j]
+                arr[j] = arr[j + 1]
+                arr[j + 1] = temp
+            }
+        }
+    }
+    cast 0
+}
+
+spell main() int {
+    smn size int = 100
+    smn arr int[100] = {0, 0, 0}
+    
+    for (i int: 0 => 99) {
+        arr[i] = 100 - i
+    }
+    
+    smn dummy1 int = printArray(arr, 100)
+    
+    smn result int = bubblesort(arr, 100)
+    
+    smn dummy2 int = printArray(arr, 100)
+    
+    cast arr[0]
+}
